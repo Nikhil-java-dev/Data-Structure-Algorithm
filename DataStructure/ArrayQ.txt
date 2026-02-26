@@ -1,0 +1,263 @@
+🟢 LEVEL 1: Absolute Beginner (Basics & Thinking)
+
+(Get comfortable with arrays + loops)
+
+Find the sum of all elements in an array
+
+Find the maximum element
+
+Find the minimum element
+
+Count even and odd numbers
+
+Count positive, negative, and zero values
+
+Print array in reverse order
+
+Check if array is sorted
+
+Find second largest element
+
+Find second smallest element
+
+Copy one array into another
+
+Swap first and last element
+
+Rotate array left by 1
+
+Rotate array right by 1
+
+Find the average of elements
+
+Search an element (linear search)
+
+Find frequency of a given element
+
+Print elements at even indices
+
+Print elements at odd indices
+
+Replace all negative numbers with 0
+
+Find sum of elements at even indices
+
+🟢 LEVEL 2: Beginner → Intermediate
+
+(Basic logic, conditions, simple optimizations)
+
+Find all duplicate elements
+
+Find all unique elements
+
+Remove duplicates from array
+
+Count occurrences of each element
+
+Find missing number in array (1 to n)
+
+Find common elements in two arrays
+
+Merge two arrays
+
+Reverse array in-place
+
+Move all zeros to end
+
+Move all zeros to beginning
+
+Segregate even and odd numbers
+
+Find the largest pair sum
+
+Find the smallest pair sum
+
+Check if array is palindrome
+
+Find the difference between max and min
+
+Find union of two arrays
+
+Find intersection of two arrays
+
+Find index of first occurrence
+
+Find index of last occurrence
+
+Replace each element with its rank
+
+🟡 LEVEL 3: Intermediate (Must-Do for Interviews)
+
+(Sorting, two pointers, hashing)
+
+Two Sum problem
+
+Three Sum problem
+
+Sort array of 0s, 1s, and 2s (Dutch National Flag)
+
+Find majority element (Boyer-Moore)
+
+Find elements greater than n/3 times
+
+Rotate array by K steps
+
+Find maximum product subarray
+
+Find minimum product subarray
+
+Find longest consecutive sequence
+
+Find missing and repeating number
+
+Rearrange array alternately (max, min)
+
+Find leaders in an array
+
+Equilibrium index
+
+Count inversions
+
+Find peak element
+
+Binary search in sorted array
+
+First and last occurrence using binary search
+
+Square root of a number using binary search
+
+Find kth smallest element
+
+Find kth largest element
+
+🟡 LEVEL 4: Intermediate → Advanced
+
+(Prefix sum, sliding window, patterns)
+
+Maximum subarray sum (Kadane’s Algorithm)
+
+Minimum subarray sum
+
+Longest subarray with given sum (positive numbers)
+
+Longest subarray with sum = 0
+
+Subarray with given sum exists or not
+
+Count subarrays with given sum
+
+Maximum sum subarray of size K
+
+Sliding window maximum
+
+Longest alternating subarray
+
+Product of array except self
+
+Find subarrays with equal number of 0s and 1s
+
+Maximum difference j – i such that arr[j] > arr[i]
+
+Trapping Rain Water
+
+Container With Most Water
+
+Minimum number of jumps to reach end
+
+Chocolate distribution problem
+
+Maximum circular subarray sum
+
+Find smallest subarray with sum greater than X
+
+Count pairs with given sum
+
+Count triplets with given sum
+
+🔴 LEVEL 5: Advanced / Product-Based Company Level
+
+(Google / Amazon / Microsoft / Flipkart style)
+
+Merge intervals
+
+Insert interval
+
+Maximum product of three numbers
+
+Find longest mountain in array
+
+Find shortest unsorted subarray
+
+Subarray sum divisible by K
+
+Count subarrays with XOR = K
+
+Maximum length of subarray with equal 0s and 1s
+
+Find all quadruplets with given sum (4Sum)
+
+Median of two sorted arrays
+
+Smallest missing positive number
+
+Maximum sum increasing subsequence
+
+Longest bitonic subarray
+
+Find repeating elements more than once without extra space
+
+Find duplicate number (Floyd’s cycle detection)
+
+Split array into equal sum parts
+
+Minimum moves to make array equal
+
+Largest rectangle in histogram
+
+Maximum width ramp
+
+Partition array into disjoint intervals
+
+🔥 LEVEL 6: Hard / Thinking Heavy
+
+(If you reach here → you’re interview ready)
+
+Count smaller elements to the right
+
+Maximum sum rectangle in 2D array
+
+Rotate matrix by 90 degrees
+
+Spiral traversal of matrix
+
+Search in sorted 2D matrix
+
+Find row with maximum 1s
+
+Submatrix sum equals K
+
+Longest arithmetic subarray
+
+Longest geometric subarray
+
+Maximum sum subarray with at least K elements
+
+Split array into K subarrays minimizing max sum
+
+Minimum swaps to sort array
+
+Find minimum swaps to bring elements ≤ K together
+
+Maximum sum path in two arrays
+
+Find maximum length chain of pairs
+
+Rearrange array so that arr[i] = i
+
+Minimum operations to make array palindrome
+
+Count distinct elements in every window
+
+Find smallest range covering elements from K lists
+
+Maximum sum of non-adjacent elements
